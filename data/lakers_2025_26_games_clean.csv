@@ -1,0 +1,83 @@
+date,round_number,game_location,arena,home_team,away_team,home_score,away_score,opponent_team,lakers_score,opponent_score,point_margin,result_for_lakers,lakers_win
+2025-10-22,1,Home,Crypto.com Arena,Los Angeles Lakers,Golden State Warriors,109,119,Golden State Warriors,109,119,-10,L,False
+2025-10-25,1,Home,Crypto.com Arena,Los Angeles Lakers,Minnesota Timberwolves,128,110,Minnesota Timberwolves,128,110,18,W,True
+2025-10-27,1,Away,Golden 1 Center,Sacramento Kings,Los Angeles Lakers,120,127,Sacramento Kings,127,120,7,W,True
+2025-10-28,1,Home,Crypto.com Arena,Los Angeles Lakers,Portland Trail Blazers,108,122,Portland Trail Blazers,108,122,-14,L,False
+2025-10-30,2,Away,Target Center,Minnesota Timberwolves,Los Angeles Lakers,115,116,Minnesota Timberwolves,116,115,1,W,True
+2025-11-01,2,Away,FedExForum,Memphis Grizzlies,Los Angeles Lakers,112,117,Memphis Grizzlies,117,112,5,W,True
+2025-11-03,2,Home,Crypto.com Arena,Los Angeles Lakers,Miami Heat,130,120,Miami Heat,130,120,10,W,True
+2025-11-04,2,Away,Moda Center,Portland Trail Blazers,Los Angeles Lakers,115,123,Portland Trail Blazers,123,115,8,W,True
+2025-11-06,3,Home,Crypto.com Arena,Los Angeles Lakers,San Antonio Spurs,118,116,San Antonio Spurs,118,116,2,W,True
+2025-11-09,3,Away,State Farm Arena,Atlanta Hawks,Los Angeles Lakers,122,102,Atlanta Hawks,102,122,-20,L,False
+2025-11-11,3,Away,Spectrum Center,Charlotte Hornets,Los Angeles Lakers,111,121,Charlotte Hornets,121,111,10,W,True
+2025-11-13,4,Away,Paycom Center,Oklahoma City Thunder,Los Angeles Lakers,121,92,Oklahoma City Thunder,92,121,-29,L,False
+2025-11-15,4,Away,Smoothie King Center,New Orleans Pelicans,Los Angeles Lakers,104,118,New Orleans Pelicans,118,104,14,W,True
+2025-11-16,4,Away,Fiserv Forum,Milwaukee Bucks,Los Angeles Lakers,95,119,Milwaukee Bucks,119,95,24,W,True
+2025-11-19,5,Home,Crypto.com Arena,Los Angeles Lakers,Utah Jazz,140,126,Utah Jazz,140,126,14,W,True
+2025-11-24,5,Away,Delta Center,Utah Jazz,Los Angeles Lakers,106,108,Utah Jazz,108,106,2,W,True
+2025-11-26,6,Home,Crypto.com Arena,Los Angeles Lakers,LA Clippers,135,118,LA Clippers,135,118,17,W,True
+2025-11-29,6,Home,Crypto.com Arena,Los Angeles Lakers,Dallas Mavericks,129,119,Dallas Mavericks,129,119,10,W,True
+2025-12-01,6,Home,Crypto.com Arena,Los Angeles Lakers,New Orleans Pelicans,133,121,New Orleans Pelicans,133,121,12,W,True
+2025-12-02,6,Home,Crypto.com Arena,Los Angeles Lakers,Phoenix Suns,108,125,Phoenix Suns,108,125,-17,L,False
+2025-12-05,7,Away,Scotiabank Arena,Toronto Raptors,Los Angeles Lakers,120,123,Toronto Raptors,123,120,3,W,True
+2025-12-06,7,Away,TD Garden,Boston Celtics,Los Angeles Lakers,126,105,Boston Celtics,105,126,-21,L,False
+2025-12-08,7,Away,Xfinity Mobile Arena,Philadelphia 76ers,Los Angeles Lakers,108,112,Philadelphia 76ers,112,108,4,W,True
+2025-12-11,7,Home,Crypto.com Arena,Los Angeles Lakers,San Antonio Spurs,119,132,San Antonio Spurs,119,132,-13,L,False
+2025-12-15,8,Away,Mortgage Matchup Center,Phoenix Suns,Los Angeles Lakers,114,116,Phoenix Suns,116,114,2,W,True
+2025-12-19,8,Away,Delta Center,Utah Jazz,Los Angeles Lakers,135,143,Utah Jazz,143,135,8,W,True
+2025-12-21,8,Away,Intuit Dome,LA Clippers,Los Angeles Lakers,103,88,LA Clippers,88,103,-15,L,False
+2025-12-24,8,Away,Mortgage Matchup Center,Phoenix Suns,Los Angeles Lakers,132,108,Phoenix Suns,108,132,-24,L,False
+2025-12-26,9,Home,Crypto.com Arena,Los Angeles Lakers,Houston Rockets,96,119,Houston Rockets,96,119,-23,L,False
+2025-12-29,9,Home,Crypto.com Arena,Los Angeles Lakers,Sacramento Kings,125,101,Sacramento Kings,125,101,24,W,True
+2025-12-31,9,Home,Crypto.com Arena,Los Angeles Lakers,Detroit Pistons,106,128,Detroit Pistons,106,128,-22,L,False
+2026-01-03,10,Home,Crypto.com Arena,Los Angeles Lakers,Memphis Grizzlies,128,121,Memphis Grizzlies,128,121,7,W,True
+2026-01-05,10,Home,Crypto.com Arena,Los Angeles Lakers,Memphis Grizzlies,120,114,Memphis Grizzlies,120,114,6,W,True
+2026-01-07,10,Away,Smoothie King Center,New Orleans Pelicans,Los Angeles Lakers,103,111,New Orleans Pelicans,111,103,8,W,True
+2026-01-08,10,Away,Frost Bank Center,San Antonio Spurs,Los Angeles Lakers,107,91,San Antonio Spurs,91,107,-16,L,False
+2026-01-10,11,Home,Crypto.com Arena,Los Angeles Lakers,Milwaukee Bucks,101,105,Milwaukee Bucks,101,105,-4,L,False
+2026-01-13,11,Away,Golden 1 Center,Sacramento Kings,Los Angeles Lakers,124,112,Sacramento Kings,112,124,-12,L,False
+2026-01-14,11,Home,Crypto.com Arena,Los Angeles Lakers,Atlanta Hawks,141,116,Atlanta Hawks,141,116,25,W,True
+2026-01-16,12,Home,Crypto.com Arena,Los Angeles Lakers,Charlotte Hornets,117,135,Charlotte Hornets,117,135,-18,L,False
+2026-01-18,12,Away,Moda Center,Portland Trail Blazers,Los Angeles Lakers,132,116,Portland Trail Blazers,116,132,-16,L,False
+2026-01-19,12,Home,Crypto.com Arena,Los Angeles Lakers,Toronto Raptors,110,93,Toronto Raptors,110,93,17,W,True
+2026-01-21,12,Away,Ball Arena,Denver Nuggets,Los Angeles Lakers,107,115,Denver Nuggets,115,107,8,W,True
+2026-01-23,13,Away,Intuit Dome,LA Clippers,Los Angeles Lakers,112,104,LA Clippers,104,112,-8,L,False
+2026-01-25,13,Away,American Airlines Center,Dallas Mavericks,Los Angeles Lakers,110,116,Dallas Mavericks,116,110,6,W,True
+2026-01-27,13,Away,United Center,Chicago Bulls,Los Angeles Lakers,118,129,Chicago Bulls,129,118,11,W,True
+2026-01-29,13,Away,Rocket Arena,Cleveland Cavaliers,Los Angeles Lakers,129,99,Cleveland Cavaliers,99,129,-30,L,False
+2026-01-31,14,Away,Capital One Arena,Washington Wizards,Los Angeles Lakers,111,142,Washington Wizards,142,111,31,W,True
+2026-02-02,14,Away,Madison Square Garden,New York Knicks,Los Angeles Lakers,112,100,New York Knicks,100,112,-12,L,False
+2026-02-04,14,Away,Barclays Center,Brooklyn Nets,Los Angeles Lakers,109,125,Brooklyn Nets,125,109,16,W,True
+2026-02-06,15,Home,Crypto.com Arena,Los Angeles Lakers,Philadelphia 76ers,119,115,Philadelphia 76ers,119,115,4,W,True
+2026-02-08,15,Home,Crypto.com Arena,Los Angeles Lakers,Golden State Warriors,105,99,Golden State Warriors,105,99,6,W,True
+2026-02-10,15,Home,Crypto.com Arena,Los Angeles Lakers,Oklahoma City Thunder,110,119,Oklahoma City Thunder,110,119,-9,L,False
+2026-02-11,15,Home,Crypto.com Arena,Los Angeles Lakers,San Antonio Spurs,108,136,San Antonio Spurs,108,136,-28,L,False
+2026-02-13,15,Home,Crypto.com Arena,Los Angeles Lakers,Dallas Mavericks,124,104,Dallas Mavericks,124,104,20,W,True
+2026-02-21,16,Home,Crypto.com Arena,Los Angeles Lakers,LA Clippers,125,122,LA Clippers,125,122,3,W,True
+2026-02-22,16,Home,Crypto.com Arena,Los Angeles Lakers,Boston Celtics,89,111,Boston Celtics,89,111,-22,L,False
+2026-02-25,16,Home,Crypto.com Arena,Los Angeles Lakers,Orlando Magic,109,110,Orlando Magic,109,110,-1,L,False
+2026-02-27,17,Away,Mortgage Matchup Center,Phoenix Suns,Los Angeles Lakers,113,110,Phoenix Suns,110,113,-3,L,False
+2026-03-01,17,Away,Chase Center,Golden State Warriors,Los Angeles Lakers,101,129,Golden State Warriors,129,101,28,W,True
+2026-03-02,17,Home,Crypto.com Arena,Los Angeles Lakers,Sacramento Kings,128,104,Sacramento Kings,128,104,24,W,True
+2026-03-04,17,Home,Crypto.com Arena,Los Angeles Lakers,New Orleans Pelicans,110,101,New Orleans Pelicans,110,101,9,W,True
+2026-03-06,18,Away,Ball Arena,Denver Nuggets,Los Angeles Lakers,120,113,Denver Nuggets,113,120,-7,L,False
+2026-03-07,18,Home,Crypto.com Arena,Los Angeles Lakers,Indiana Pacers,128,117,Indiana Pacers,128,117,11,W,True
+2026-03-08,18,Home,Crypto.com Arena,Los Angeles Lakers,New York Knicks,110,97,New York Knicks,110,97,13,W,True
+2026-03-11,18,Home,Crypto.com Arena,Los Angeles Lakers,Minnesota Timberwolves,120,106,Minnesota Timberwolves,120,106,14,W,True
+2026-03-13,19,Home,Crypto.com Arena,Los Angeles Lakers,Chicago Bulls,142,130,Chicago Bulls,142,130,12,W,True
+2026-03-15,19,Home,Crypto.com Arena,Los Angeles Lakers,Denver Nuggets,127,125,Denver Nuggets,127,125,2,W,True
+2026-03-17,19,Away,Toyota Center,Houston Rockets,Los Angeles Lakers,92,100,Houston Rockets,100,92,8,W,True
+2026-03-19,20,Away,Toyota Center,Houston Rockets,Los Angeles Lakers,116,124,Houston Rockets,124,116,8,W,True
+2026-03-20,20,Away,Kaseya Center,Miami Heat,Los Angeles Lakers,126,134,Miami Heat,134,126,8,W,True
+2026-03-21,20,Away,Kia Center,Orlando Magic,Los Angeles Lakers,104,105,Orlando Magic,105,104,1,W,True
+2026-03-23,20,Away,Little Caesars Arena,Detroit Pistons,Los Angeles Lakers,113,110,Detroit Pistons,110,113,-3,L,False
+2026-03-25,21,Away,Gainbridge Fieldhouse,Indiana Pacers,Los Angeles Lakers,130,137,Indiana Pacers,137,130,7,W,True
+2026-03-28,21,Home,Crypto.com Arena,Los Angeles Lakers,Brooklyn Nets,116,99,Brooklyn Nets,116,99,17,W,True
+2026-03-31,21,Home,Crypto.com Arena,Los Angeles Lakers,Washington Wizards,120,101,Washington Wizards,120,101,19,W,True
+2026-04-01,21,Home,Crypto.com Arena,Los Angeles Lakers,Cleveland Cavaliers,127,113,Cleveland Cavaliers,127,113,14,W,True
+2026-04-03,22,Away,Paycom Center,Oklahoma City Thunder,Los Angeles Lakers,139,96,Oklahoma City Thunder,96,139,-43,L,False
+2026-04-05,22,Away,American Airlines Center,Dallas Mavericks,Los Angeles Lakers,134,128,Dallas Mavericks,128,134,-6,L,False
+2026-04-08,22,Home,Crypto.com Arena,Los Angeles Lakers,Oklahoma City Thunder,87,123,Oklahoma City Thunder,87,123,-36,L,False
+2026-04-10,23,Away,Chase Center,Golden State Warriors,Los Angeles Lakers,103,119,Golden State Warriors,119,103,16,W,True
+2026-04-11,23,Home,Crypto.com Arena,Los Angeles Lakers,Phoenix Suns,101,97,Phoenix Suns,101,97,4,W,True
+2026-04-13,23,Home,Crypto.com Arena,Los Angeles Lakers,Utah Jazz,131,107,Utah Jazz,131,107,24,W,True
